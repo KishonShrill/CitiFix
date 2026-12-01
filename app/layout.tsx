@@ -35,6 +35,9 @@ export const metadata: Metadata = {
     "og:logo": "https://citifix.betteriligancity.org/icon.svg",
     "theme-color": "#2563eb",
   },
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

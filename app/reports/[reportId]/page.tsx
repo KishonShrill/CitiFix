@@ -53,7 +53,7 @@ export async function generateMetadata(
       card: "summary_large_image",
       title: foundReport.title,
       description: foundReport.description,
-      images: [`https://citifix.betteriligancity.org/reports/${reportId}/opengraph-image`],
+      images: [ogImageUrl],
     },
   };
 }
